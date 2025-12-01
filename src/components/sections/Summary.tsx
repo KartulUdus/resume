@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { useLanguage } from '../../app/providers/LanguageContext';
 import './Summary.css';
 
 interface SummaryProps {
