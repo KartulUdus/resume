@@ -1,0 +1,133 @@
+.print-page {
+  padding: 2rem;
+  background: white;
+  color: black;
+  max-width: 210mm;
+  margin: 0 auto;
+}
+
+.print-container {
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+.print-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #000;
+}
+
+.print-name-section h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.print-headline {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.print-meta {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.print-section {
+  margin-bottom: 2rem;
+  page-break-inside: avoid;
+}
+
+.print-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.print-content {
+  font-size: 0.95rem;
+}
+
+.print-content p {
+  margin-bottom: 0.75rem;
+}
+
+.print-experience-item {
+  margin-bottom: 1.5rem;
+  page-break-inside: avoid;
+}
+
+.print-experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.25rem;
+}
+
+.print-experience-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.print-date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.print-location {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.print-skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.print-skill-item {
+  margin-bottom: 1rem;
+}
+
+.print-skill-item h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.print-skill-item p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.print-languages,
+.print-interests {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.print-language-item,
+.print-interest-item {
+  font-size: 0.95rem;
+}
+
+@media print {
+  .print-page {
+    padding: 0;
+  }
+  
+  .print-section {
+    page-break-inside: avoid;
+  }
+  
+  .print-experience-item {
+    page-break-inside: avoid;
+  }
+}
+
+

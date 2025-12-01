@@ -1,0 +1,484 @@
+{
+  "basics": {
+    "name": "Derek Mäekask",
+    "headline": "Vanem tarkvaraarendaja ja meeskonnajuht",
+    "email": "derek.maekask@gmail.com",
+    "phone": "+372 5136194",
+    "location": "Tallinn, Eesti",
+    "url": {
+      "label": "",
+      "href": ""
+    },
+    "customFields": [],
+    "picture": {
+      "url": "https://storage.rxresu.me/cmevmv1oi8b6grxdfw6o9d1v0/pictures/u0k1v8xqu5mmahp8vdscy8qz.jpg",
+      "size": 164,
+      "aspectRatio": 0.75,
+      "borderRadius": 0,
+      "effects": {
+        "hidden": false,
+        "border": false,
+        "grayscale": false
+      }
+    }
+  },
+  "sections": {
+    "summary": {
+      "name": "Kokkuvõte",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "summary",
+      "content": "<p>Vanem tarkvaraarendaja meeskonnajuhi kogemusega. Node.js/TypeScript ja React andmeteadlike ning reaalajalahenduste juures GCP‑s. VNTRS consulting Eesti jaoskonna juht: igakuised 1:1‑vestlused, poolaastased eesmärkide seadmised, iga‑aastased kliendi tagasisideme põhised tulemus‑ ja palgaülevaated; konfliktide lahendamine ning kontori toimingud/partnerite koordineerimine (üüriandja, töövõtjad, varustus/litsentsid, koosolekuruum).</p>"
+    },
+    "awards": {
+      "name": "Tunnustused",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "awards",
+      "items": []
+    },
+    "certifications": {
+      "name": "Sertifikaadid",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "certifications",
+      "items": []
+    },
+    "education": {
+      "name": "Haridus",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "education",
+      "items": [
+        {
+          "id": "tpekhmuy7vesy4f77ztzxgy5",
+          "visible": true,
+          "institution": "Tallinna Tehnikaülikool",
+          "studyType": "",
+          "area": "Arvutiteadus / informaatika",
+          "score": "",
+          "date": "2009 - 2011",
+          "summary": "<p></p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "experience": {
+      "name": "Töökogemus",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "experience",
+      "items": [
+        {
+          "id": "6e4lcb0ztodib1d23341eiqf",
+          "visible": true,
+          "company": "VNTRS",
+          "position": "Vanem tarkvaraarendaja ja meeskonnajuht",
+          "location": "Tallinn, Eesti",
+          "date": "Mar 2024 – Sep 2025",
+          "summary": "<p>Meeskonna/tribu juht Eestis (alates märts 2024): igakuised 1:1‑vestlused, poolaastased eesmärgid kooskõlas ettevõtte eesmärkidega; iga‑aastased tulemus‑ ja palgaülevaated klienditagasiside põhjal. Ulatuse ja tähtaegadega seotud vaidluste lahendamine; sidusrühmade juhtimine. Kontori toimingud ja tarnijate koordineerimine (üüriandja, töövõtjad, varustus/litsentsid; seadistasin koosolekunurga TV/diivaniga). Vajadusel käed‑külge arendus. Valik klienditöid: <br>• Ignite – Uuendasin rea‑tasandi turvapoliitikaid ja koostöö elutsüklit: reeglid vastete/lingitud ettevõtete loomisele, kontaktandmete avanemisele ning loobunud vastete eemaldamisele; lisasin kiirstaatusmoodulid. Stack: Node.js, Express, GraphQL, PostgreSQL, React. <br>• Votemo – Jätkuvad platvormi täiustused ja CI/CD eestvedamine 11 teenusele.</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "123sqmhaa2as4sfru6plsfbp",
+          "visible": true,
+          "company": "VNTRS",
+          "position": "Vanem tarkvaraarendaja",
+          "location": "Tallinn, Eesti",
+          "date": "Oct 2021 – Mar 2024",
+          "summary": "<p>Full-stack ja platvormi arendus mitme kliendi juures; panus CI/CD‑sse ja tarkvara kvaliteeti. Valik klienditöid: <br>• Votemo – Ehitasin ja vedasin deploy torustikud 11 mikroteenusele; lisasin testid uutele ja optimeeritud funktsioonidele. Rakendasin Google Docs/Sheets import‑/ekspordi sündmuste halduseks; filmifestivalide mastaap ~1–5k unikaalset kontakti festivali kohta; alla 500 samaaegset kasutajat. Stack: React, TypeScript, GCP (Cloud Run/Functions, Pub/Sub), Terraform. <br>• Ingka Digital / IKEA – Digitaalsete varade halduse torustikud GCP‑s; duplikaatpiltide tuvastus PostgreSQLi vektoriesituste abil; ~70% uutest üleslaadimistest tuvastati duplikaatidena &gt;90% kindlusega. Vastutasin turvakontrollide eest GitHub Actionsis (sõltuvuste haavatavuste skannid koondatud ühtseteks PR‑ideks); uuendasin torustikke keskkonnamuutujatega. Elasticsearch + Pub/Sub. <br>• Superfluid – Uus Reacti juhtpaneel ja komponendisüsteem. </p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "1yl578rk2wppokk75ca5f4yt",
+          "visible": true,
+          "company": "Wallester AS",
+          "position": "Vanem backendi arendaja",
+          "location": "Tallinn, Eesti",
+          "date": "Apr 2021 – Aug 2021",
+          "summary": "<p>Rakendasin Visa kaartide väljastamise platvormile CRUD‑lõpp‑punktid ja vastavad gRPC‑päringud teenusteüliselt; backend Go; taristu AWS‑is.</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "qkx2wcxvdzv61a6ijez1xs79",
+          "visible": true,
+          "company": "ForwardView",
+          "position": "Frontendi arendaja",
+          "location": "Tallinn, Eesti",
+          "date": "Mar 2020 – Apr 2020",
+          "summary": "<p>Lühiprojekt: UX/UI täiendused ja stabiilsusparandused CRM‑i frontendis (Vue/Vuex).</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "qq75huofmkpe9b4jljfzow8e",
+          "visible": true,
+          "company": "NodeSwat",
+          "position": "Tarkvaraarendaja",
+          "location": "",
+          "date": "May 2019 – Mar 2020",
+          "summary": "<p>Rakendasin platvormitasud Eesti populaarses P2P‑turul; vedasin Lõuna‑Aafrika lansseerimise. Node.js mikroteenused + Angular.js; PostgreSQL/Redis; veidi GCP‑d ja Dockerit; juurutus Herokus.</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "8bgetty5ao5ukkxc9k2jlz3h",
+          "visible": true,
+          "company": "MYJAR",
+          "position": "Tarkvaraarendaja",
+          "location": "Tallinn, Eesti",
+          "date": "Aug 2017 – May 2019",
+          "summary": "<p>Arendasin Node.js mikroteenuse, mis paralleelistas maksete töötlemise sissenõudmise päeval ja vähendas tööaja ~14 tunnilt 3–5 tunnini. Hooldasin ja laiendasin pärand‑PHP CRM‑i, juhtisin intsidentide lahendust, kuumparandusi ja algpõhjuste analüüsi, et taastada mõjutatud kliendikontod.<br><em>Tech: Node.js/TypeScript, RabbitMQ, PostgreSQL, MySQL, Jenkins</em></p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "b2l2rt8gsrl8kemn1apeow5l",
+          "visible": true,
+          "company": "MYJAR",
+          "position": "Kvaliteediinsener",
+          "location": "Tallinn",
+          "date": "Oct 2015 – Aug 2017",
+          "summary": "Testiplaanid ja automatiseerimine; panus disainikoosolekutesse ja erijuhtude katvusesse. Tööriistad: Node.js, PHP, Mocha/Chai, MySQL, Jenkins.",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "volunteer": {
+      "name": "Vabatahtlik töö",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "volunteer",
+      "items": []
+    },
+    "interests": {
+      "name": "Huvialad",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "interests",
+      "items": [
+        {
+          "id": "lwoeqwhzlaswjpdegcbf50iw",
+          "visible": true,
+          "name": "3D‑printimine",
+          "keywords": [
+            "Prototüüpimine",
+            "Tinkercad",
+            "Blender",
+            "mesh parandus",
+            "modelleerimine"
+          ]
+        },
+        {
+          "id": "can1043gqgkjpjbag2eq557y",
+          "visible": true,
+          "name": "Kodulabor - isemajutatud serveri infrastruktuur",
+          "keywords": [
+            "Linuxi serverihaldus",
+            "Docker",
+            "Võrgundus ja DNS",
+            "TLS / HTTPS",
+            "Teenuste orkestreerimine",
+            "Varundus ja monitooring"
+          ]
+        },
+        {
+          "id": "b3gbbfoza50klbr6biojua2z",
+          "visible": true,
+          "name": "Piljard",
+          "keywords": [
+            "Võistluskogemus",
+            "8 pall",
+            "9 pall",
+            "Stateegiline mõtlemine",
+            "keskendumine ja täpsus"
+          ]
+        }
+      ]
+    },
+    "languages": {
+      "name": "Keeled",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "languages",
+      "items": [
+        {
+          "id": "jwl05dg2qbwbsi5sa9fhk26f",
+          "visible": true,
+          "name": "Eesti keel",
+          "description": "Emakeel / professionaalne tase",
+          "level": 5
+        },
+        {
+          "id": "ai9uwmtgb0vbntgcpv4s3czf",
+          "visible": true,
+          "name": "Inglise keel",
+          "description": "Sorav / professionaalne tase",
+          "level": 5
+        },
+        {
+          "id": "ane38gt9a5adoslk6lavop1p",
+          "visible": true,
+          "name": "Vene keel",
+          "description": "Baasteadmised, piiratud rääkimisoskus",
+          "level": 1
+        }
+      ]
+    },
+    "profiles": {
+      "name": "Profiilid",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "profiles",
+      "items": [
+        {
+          "id": "u3zdy6ytr1eh4b85gdp8h80n",
+          "visible": true,
+          "network": "LinkedIn",
+          "username": "LinkedIn",
+          "icon": "linkedin",
+          "url": {
+            "label": "",
+            "href": "https://www.linkedin.com/in/derek-m%C3%A4ekask-890295128/"
+          }
+        },
+        {
+          "id": "wffa1irzq6krpa5ijer4yqph",
+          "visible": true,
+          "network": "Github",
+          "username": "Git",
+          "icon": "github",
+          "url": {
+            "label": "",
+            "href": "https://github.com/kartuludus"
+          }
+        }
+      ]
+    },
+    "projects": {
+      "name": "Projektid",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "projects",
+      "items": []
+    },
+    "publications": {
+      "name": "Publikatsioonid",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "publications",
+      "items": []
+    },
+    "references": {
+      "name": "Soovitused",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "references",
+      "items": []
+    },
+    "skills": {
+      "name": "Kogemused",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "skills",
+      "items": [
+        {
+          "id": "9z410h1c79vdyo5fjrgvytdt",
+          "visible": true,
+          "name": "Backendi arendus",
+          "description": "Node.js, TypeScript, Golang, Rust, Express, GraphQL/REST, PostgreSQL/MySQL, Redis, RabbitMQ",
+          "level": 5,
+          "keywords": [
+            "Node.js",
+            "TypeScript",
+            "Express",
+            "GraphQL",
+            "REST",
+            "PostgreSQL",
+            "MySQL",
+            "Redis",
+            "RabbitMQ",
+            "Golang",
+            "Rust"
+          ]
+        },
+        {
+          "id": "s44kv6mwv9ggj7zmrmqv5mjr",
+          "visible": true,
+          "name": "Frontendi arendus (React)",
+          "description": "React, Redux Toolkit, Next.js, kaasaegsed komponendisüsteemid ja testimine",
+          "level": 4,
+          "keywords": [
+            "React",
+            "Redux Toolkit",
+            "Next.js",
+            "Testing"
+          ]
+        },
+        {
+          "id": "mq81km1tmcdth1oq1z7f3mlj",
+          "visible": true,
+          "name": "Mobiil arendus",
+          "description": "React-Native, Swift",
+          "level": 4,
+          "keywords": [
+            "React-native",
+            "Swift"
+          ]
+        },
+        {
+          "id": "0dwf7kp6xybv7nc8w6ykybyc",
+          "visible": true,
+          "name": "Pilv ja platvorm (GCP‑esmane)",
+          "description": "GCP (Cloud Run, Cloud Functions, Pub/Sub, Cloud Storage), Terraform, Docker, GitHub Actions CI/CD",
+          "level": 5,
+          "keywords": [
+            "GCP",
+            "Cloud Run",
+            "Cloud Functions",
+            "Pub/Sub",
+            "Cloud Storage",
+            "Terraform",
+            "Docker",
+            "GitHub Actions",
+            "CI/CD"
+          ]
+        },
+        {
+          "id": "0msq3srpb3d1ycwr4mfwhun1",
+          "visible": true,
+          "name": "Andmed ja jälgitavus",
+          "description": "Sündmustepõhised torustikud, ETL/ajastamine, Elasticsearch, Postgres vektorid (duplikaatide tuvastus), monitooring ja häired",
+          "level": 3,
+          "keywords": [
+            "ETL",
+            "Event-driven",
+            "Elasticsearch",
+            "PostgreSQL vectors",
+            "Monitoring",
+            "Alerting"
+          ]
+        },
+        {
+          "id": "etstyd2kd0uaye5qadljzhlu",
+          "visible": true,
+          "name": "Juhtimine ja tarne",
+          "description": "Inimeste juhtimine (1:1‑d, eesmärgid, tulemus‑ ja palgaülevaated), sidusrühmade juhtimine, konfliktide lahendamine, kontori toimingud/tarnijate koordineerimine",
+          "level": 4,
+          "keywords": [
+            "People management",
+            "1:1s",
+            "Goal setting",
+            "Performance reviews",
+            "Stakeholder management",
+            "Conflict resolution",
+            "Office ops",
+            "Vendor coordination"
+          ]
+        }
+      ]
+    },
+    "custom": {
+      "eyj50qgpyhl35ap9x5ptskfj": {
+        "name": "Kohandatud jaotis",
+        "columns": 1,
+        "separateLinks": true,
+        "visible": true,
+        "id": "eyj50qgpyhl35ap9x5ptskfj",
+        "items": []
+      }
+    }
+  },
+  "metadata": {
+    "template": "chikorita",
+    "layout": [
+      [
+        [
+          "profiles",
+          "summary",
+          "experience",
+          "education",
+          "projects",
+          "volunteer",
+          "references",
+          "custom.eyj50qgpyhl35ap9x5ptskfj"
+        ],
+        [
+          "skills",
+          "interests",
+          "certifications",
+          "awards",
+          "publications",
+          "languages"
+        ]
+      ]
+    ],
+    "css": {
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}",
+      "visible": false
+    },
+    "page": {
+      "margin": 18,
+      "format": "a4",
+      "options": {
+        "breakLine": false,
+        "pageNumbers": true
+      }
+    },
+    "theme": {
+      "background": "#ffffff",
+      "text": "#000000",
+      "primary": "#0284c7"
+    },
+    "typography": {
+      "font": {
+        "family": "IBM Plex Serif",
+        "subset": "latin",
+        "variants": [
+          "regular",
+          "italic",
+          "600"
+        ],
+        "size": 14
+      },
+      "lineHeight": 1.5,
+      "hideIcons": false,
+      "underlineLinks": true
+    },
+    "notes": ""
+  }
+}
